@@ -1,0 +1,2 @@
+# Hollywood-bets
+Aviator predictor
